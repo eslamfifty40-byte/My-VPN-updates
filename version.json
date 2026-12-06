@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/eslamfifty40-byte/My-VPN-updates/releases/download/v1.1.0/My-VPN-v1.1.0.apk","notes":"إصلاح رفض النظام عند الاتصال، وإصلاح الكلام اللي كان بيظهر تحت الشاشة، وإضافة التحديث من جوه التطبيق.","versionCode":2,"versionName":"1.1.0"}
+{"versionCode":3,"versionName":"1.1.1","apkUrl":"https://github.com/eslamfifty40-byte/My-VPN-updates/releases/download/v1.1.1/My-VPN-v1.1.1.apk","notes":"v1.1.1 fixes: VPN permission flow owned by the main screen, system-denied fix, WindowInsets fix, live server refresh on open."}
