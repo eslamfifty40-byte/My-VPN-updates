@@ -1,1 +1,6 @@
-{"versionCode":3,"versionName":"1.1.1","apkUrl":"https://github.com/eslamfifty40-byte/My-VPN-updates/releases/download/v1.1.1/My-VPN-v1.1.1.apk","notes":"v1.1.1 fixes: VPN permission flow owned by the main screen, system-denied fix, WindowInsets fix, live server refresh on open."}
+{
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/eslamfifty40-byte/My-VPN-updates/releases/download/v1.2.0/My-VPN-v1.2.0.apk",
+  "notes": "v1.2.0: no automatic server switching — the app connects only to the server you pick yourself in the new per-country server picker (source, protocol/port, ping, alive status shown per server). VPNBook added as a second free source (US/CA/GB/DE/FR) next to VPN Gate, all probed for liveness before listing. Connect attempts are bounded (20s); if your chosen server fails, the VPN closes and your internet returns immediately, with retry / pick-another-server buttons waiting for your tap. Post-connect traffic check so a dead tunnel never shows as connected. Arabic connection statuses everywhere."
+}
